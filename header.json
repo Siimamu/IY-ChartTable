@@ -1,8 +1,7 @@
 {"name" : "IBARAGI_YOSHIMI ChartTable","symbol" : "IY","data_url" : "https://script.google.com/macros/s/AKfycbwh8_hmEG17KEOjmCxCdKBnDqJoyvpt09gwwu-Tuq-BBiW42OhF86spMdzEf5U_rwVA/exec","level_order" : [],
 "course":[
-{"name":"IY_ChartDAN Season3 Tier★★","constraint":["grade_mirror","gauge_lr2",""],"md5": ["f67266431bfe3dee2c695ad633d95f83","71c9bb74c392731ab20684c8afb70cd3","81b883dd84bc4460b0357a78c2c8899d","650e8472e7a74456beb471feb5c9903c"]}
-{"name":"IY_ChartDAN Season3 Tier★★+","constraint":["grade_mirror","gauge_lr2",""],"md5": ["fc9d47b8ccd5c6c76c8aab9ba7e38c25","b246d1e77cee81b294c4d9bd120ac0b2","22abce945599653b6dac946c35ba8845","945fb14b9e8b414f919a009aa27e0e85"]}
-{"name":"IY_ChartDAN Season3 Tier(^^)","constraint":["grade_mirror","gauge_lr2",""],"md5": ["0469401bc7bff42ef51e00ea26627d4d","9a7d2c2e4a5ed38cb55559e2cbab00df","fcfb09ebc79597876c482d8ab7e389e6","1c79a9ab321ac99e05ff0b01f16b018e"]}
+{"name":"IY_ChartDAN Season3 Tier★★","constraint":["grade_mirror","gauge_lr2",""],"md5": ["f67266431bfe3dee2c695ad633d95f83","71c9bb74c392731ab20684c8afb70cd3","81b883dd84bc4460b0357a78c2c8899d","650e8472e7a74456beb471feb5c9903c"]},
+{"name":"IY_ChartDAN Season3 Tier★★+","constraint":["grade_mirror","gauge_lr2",""],"md5": ["fc9d47b8ccd5c6c76c8aab9ba7e38c25","b246d1e77cee81b294c4d9bd120ac0b2","22abce945599653b6dac946c35ba8845","945fb14b9e8b414f919a009aa27e0e85"]},
+{"name":"IY_ChartDAN Season3 Tier(^^)","constraint":["grade_mirror","gauge_lr2",""],"md5": ["0469401bc7bff42ef51e00ea26627d4d","9a7d2c2e4a5ed38cb55559e2cbab00df","fcfb09ebc79597876c482d8ab7e389e6","1c79a9ab321ac99e05ff0b01f16b018e"]},
 {"name":"IY_ChartDAN Season3 Tier(^^)+","constraint":["grade_mirror","gauge_lr2",""],"md5": ["24bf0a5b63561d3e9cfca3e81b90ddcb","e2c571ce91cf4bf2090c5b22913d772a","c86c2fd13fa6fc6a4879f3da6b5cd0e9","99bc6fdaa894516b57cb35140bb70fa3"]}
-
 ]}
